@@ -51,16 +51,16 @@ Firstly, the Application Servers should run in a clustered configuration with au
 Each web server instance will host the following components, depending on it's type:
 
 * Content Authoring
-** Reverse Proxy (Nginx)
-** Application Server (Tomcat)
-** Content Authoring (Hippo CMS)
-** Content Delivery (Hippo HST) (this is required for previewing during Authoring)
-** Content Repository
+  * Reverse Proxy (Nginx)
+  * Application Server (Tomcat)
+  * Content Authoring (Hippo CMS)
+  * Content Delivery (Hippo HST) (this is required for previewing during Authoring)
+  * Content Repository
 * Content Delivery
-** Reverse Proxy (Nginx)
-** Application Server (Tomcat)
-** Hippo Content Delivery (Hippo HST)
-** Hippo Content Repository
+  * Reverse Proxy (Nginx)
+  * Application Server (Tomcat)
+  * Hippo Content Delivery (Hippo HST)
+  * Hippo Content Repository
 
 The database server will host the Content Repository.  Like the Application Servers, it will also be clustered, available across AZs, with automated failover.
 
