@@ -10,6 +10,8 @@ These are the following concepts that will be need to realised in this architect
 * Content Delivery - Public facing component which is in practice the actual website;
 * Content Repository - Storage of all the authored content, both the Content Authoring and Content Delivery components link to a common Content Repository
 
+[TBC - insert diagram]
+
 ## Logical Architecture
 
 [Hippo CMS](http://www.onehippo.org) will be used to realise key conceptual components.  The information below is correct as of January 2016 using Hippo CMS 10.
@@ -20,15 +22,11 @@ By default, this architecture separates out the logical CMS and HST ("site") com
 * Content Delivery - Hippo HST (a.k.a "site") component;
 * Content Repository - Hippo Repository.
 
-[TBC - insert diagram]
-
 In addition, Hippo requires the following additional components:
 
 * [Reverse Proxy](https://en.wikipedia.org/wiki/Reverse_proxy) - To modify HTTP request/responses to the Application Server hosting the Hippo components;
 * [Application Server](https://en.wikipedia.org/wiki/Application_server) - Running the Hippo CMS and HST components;
 * [Database Server](https://en.wikipedia.org/wiki/Database_server) - To back the Hippo Content Repository.
-
-[TBC - insert diagram]
 
 The following components have been chosen to realise those additions:
 
